@@ -9,10 +9,11 @@
         <a
           href="#home"
           class="brand"
+          :aria-label="$t('brand_home')"
           @click.prevent="scrollTo('#home')"
         >
-          <span class="mark">B</span>
-          <span>bobagi</span>
+          <span class="mark">GP</span>
+          <span>Gustavo Perin</span>
         </a>
         <nav
           ref="navlinks"
@@ -152,9 +153,8 @@
               v-html="$t('hero_lead')"
             ></p>
             <p
-              class="sub mono"
-              v-html="$t('hero_sub')"
-            ></p>
+              class="sub"
+            >{{ $t('hero_sub') }}</p>
             <div class="cta-row">
               <a
                 href="#contact"
@@ -240,15 +240,6 @@
             </div>
           </div>
         </div>
-
-        <div class="wrap">
-          <div class="marquee">
-            <div class="marquee-track">
-              <span>Python<i></i>Node.js<i></i>C#<i></i>Next.js<i></i>Vue<i></i>TypeScript<i></i>Automation<i></i>Game Bots<i></i></span>
-              <span>Python<i></i>Node.js<i></i>C#<i></i>Next.js<i></i>Vue<i></i>TypeScript<i></i>Automation<i></i>Game Bots<i></i></span>
-            </div>
-          </div>
-        </div>
       </section>
 
       <!-- ============ ABOUT ============ -->
@@ -261,20 +252,6 @@
                 class="big"
                 v-html="$t('about_text')"
               ></p>
-              <div class="facts">
-                <div class="fact">
-                  <div class="n">5+</div>
-                  <div class="l">{{ $t('fact_years') }}</div>
-                </div>
-                <div class="fact">
-                  <div class="n">11+</div>
-                  <div class="l">{{ $t('fact_live') }}</div>
-                </div>
-                <div class="fact">
-                  <div class="n">6</div>
-                  <div class="l">{{ $t('fact_applang') }}</div>
-                </div>
-              </div>
             </div>
             <div class="stack-card">
               <h4>{{ $t('stack_title') }}</h4>
@@ -286,6 +263,19 @@
                 >{{ t }}</span>
               </div>
             </div>
+          </div>
+          <div class="career reveal">
+            <h3>{{ $t('career_title') }}</h3>
+            <ol>
+              <li
+                v-for="c in career"
+                :key="c.place"
+              >
+                <b>{{ c.place }}</b>
+                <span>{{ $t(c.roleKey) }}</span>
+                <time>{{ c.whenKey ? $t(c.whenKey) : c.when }}</time>
+              </li>
+            </ol>
           </div>
         </div>
       </section>
@@ -370,8 +360,15 @@
         <div class="wrap">
           <div class="sec-head reveal">
             <div>
-              <div class="sec-tag">{{ $t('nav_games') }}</div>
-              <h2 v-html="$t('games_title')"></h2>
+              <img
+                class="bobagi-logo"
+                src="/bobagi-logo.webp"
+                width="480"
+                height="419"
+                alt="Bobagi"
+                loading="lazy"
+              />
+              <h2>{{ $t('nav_games') }}</h2>
             </div>
             <p>{{ $t('games_sub') }}</p>
           </div>
@@ -423,50 +420,6 @@
                   class="btn btn-ghost"
                   to="/p/tictacverse"
                 >{{ $t('cs_tag') }}</router-link>
-              </div>
-            </div>
-          </div>
-
-          <div class="game-feat reveal">
-            <div class="art">
-              <img
-                class="wide"
-                src="/screenshots/herowars.png"
-                alt="Hero Wars Bot"
-                loading="lazy"
-              />
-            </div>
-            <div class="info">
-              <div class="glogo">Hero Wars: Dominion Era</div>
-              <h3><span class="hl">API</span> Bot</h3>
-              <p>{{ $t('game_desc') }}</p>
-              <p>{{ $t('game_how') }}</p>
-              <p class="warn">{{ $t('game_warn') }}</p>
-              <div class="btns">
-                <span
-                  class="status live"
-                  style="align-self:center"
-                >{{ $t('st_live') }}</span>
-                <a
-                  class="btn btn-dark"
-                  href="https://herowars.bobagi.space"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  ><circle
-                    cx="12"
-                    cy="12"
-                    r="9"
-                  /><path d="M3 12h18M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18" /></svg>
-                  <span>{{ $t('cta_site') }}</span>
-                </a>
               </div>
             </div>
           </div>
@@ -523,6 +476,50 @@
                 </div>
               </div>
             </article>
+          </div>
+
+          <div class="game-feat reveal">
+            <div class="art">
+              <img
+                class="wide"
+                src="/screenshots/herowars.png"
+                alt="Hero Wars Bot"
+                loading="lazy"
+              />
+            </div>
+            <div class="info">
+              <div class="glogo">Hero Wars: Dominion Era</div>
+              <h3><span class="hl">API</span> Bot</h3>
+              <p>{{ $t('game_desc') }}</p>
+              <p>{{ $t('game_how') }}</p>
+              <p class="warn">{{ $t('game_warn') }}</p>
+              <div class="btns">
+                <span
+                  class="status live"
+                  style="align-self:center"
+                >{{ $t('st_live') }}</span>
+                <a
+                  class="btn btn-dark"
+                  href="https://herowars.bobagi.space"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ><circle
+                    cx="12"
+                    cy="12"
+                    r="9"
+                  /><path d="M3 12h18M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18" /></svg>
+                  <span>{{ $t('cta_site') }}</span>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -712,7 +709,7 @@
     <footer>
       <div class="wrap foot-inner">
         <div class="foot-brand">
-          © {{ year }} <span>bobagi</span><span class="foot-rights"> · {{ $t('foot_rights') }}</span>
+          © {{ year }} <span>Gustavo Perin</span><span class="foot-rights"> · {{ $t('foot_rights') }}</span>
         </div>
         <div class="foot-soc">
           <a
@@ -755,18 +752,29 @@ export default {
       highContrast: false,
       mobileOpen: false,
       stack: [
-        "Python",
-        "Node.js",
-        "C#",
-        "Next.js",
-        "Vue",
         "TypeScript",
-        ".NET",
-        "PostgreSQL",
+        "Node.js",
+        "NestJS",
+        "Go",
+        "C#",
+        "Python",
+        "Kafka",
+        "gRPC",
+        "Kubernetes",
         "Docker",
-        "Selenium",
-        "Tailwind",
-        "Git",
+        "GCP",
+        "PostgreSQL",
+        "ClickHouse",
+        "Vue",
+        "Next.js",
+        "SvelteKit",
+      ],
+      // same facts as public/cv/*.pdf: change both together
+      career: [
+        { place: "Unifique Telecomunicações", roleKey: "career_eng", whenKey: "career_now" },
+        { place: "Triplos Tecnologia e Sistemas", roleKey: "career_dev", when: "2021 - 2023" },
+        { place: "NetDente", roleKey: "career_jr", when: "2020 - 2021" },
+        { place: "Universidade de São Paulo (USP)", roleKey: "career_usp", when: "2018 - 2023" },
       ],
       links: {
         coffee:
@@ -777,19 +785,11 @@ export default {
       },
       projects: [
         {
-          name: "Cartomania",
-          img: "/screenshots/cartomania.png",
-          descKey: "proj_carto",
-          tags: ["SvelteKit", "NestJS", "PostgreSQL"],
-          live: "https://cartomania.bobagi.space",
-          github: "https://github.com/Bobagi/cartomania",
-        },
-        {
-          name: "Porkfolio",
-          img: "/screenshots/porkfolio.png",
-          descKey: "proj_coin",
+          name: "Tona",
+          img: "/screenshots/tona.png",
+          descKey: "proj_tona",
           tags: ["SvelteKit", "Go", "PostgreSQL"],
-          live: "https://porkfolio.bobagi.space",
+          live: "https://tona.bobagi.space",
         },
         {
           name: "Warframe Farm Helper",
@@ -834,6 +834,14 @@ export default {
         },
       ],
       gameCards: [
+        {
+          name: "Cartomania",
+          img: "/screenshots/cartomania.png",
+          descKey: "proj_carto",
+          tags: ["SvelteKit", "NestJS", "PostgreSQL"],
+          live: "https://cartomania.bobagi.space",
+          github: "https://github.com/Bobagi/cartomania",
+        },
         {
           name: "Blockaboom",
           img: "/screenshots/blockaboom.png",
@@ -1067,9 +1075,6 @@ html[data-contrast="high"] .bp nav.links a {
   color: var(--text);
   font-weight: 800;
 }
-html[data-contrast="high"] .bp .marquee-track span {
-  color: var(--text);
-}
 html[data-contrast="high"] .bp .fact .n,
 html[data-contrast="high"] .bp .sec-tag,
 html[data-contrast="high"] .bp .more,
@@ -1184,6 +1189,7 @@ html[data-contrast="high"] .bp button:focus-visible {
   font-weight: 900;
   font-size: 20px;
   letter-spacing: -0.02em;
+  white-space: nowrap;
 }
 .bp .brand .mark {
   width: 34px;
@@ -1193,7 +1199,7 @@ html[data-contrast="high"] .bp button:focus-visible {
   color: var(--on-yellow);
   display: grid;
   place-items: center;
-  font-size: 19px;
+  font-size: 15px;
   font-weight: 900;
   transform: rotate(-6deg);
   box-shadow: 0 6px 18px -6px var(--yellow);
@@ -1336,7 +1342,7 @@ html[data-contrast="high"] .bp button:focus-visible {
 }
 .bp .hero h1 {
   font-weight: 900;
-  font-size: clamp(44px, 6.6vw, 96px);
+  font-size: clamp(40px, 5.8vw, 76px);
   line-height: 1;
   letter-spacing: -0.035em;
   margin-bottom: 30px;
@@ -1387,8 +1393,7 @@ html[data-contrast="high"] .bp button:focus-visible {
   font-weight: 600;
 }
 .bp .hero .sub {
-  font-family: "JetBrains Mono";
-  font-size: 13.5px;
+  font-size: 15px;
   color: var(--text);
   margin-bottom: 30px;
 }
@@ -1547,58 +1552,6 @@ html[data-contrast="high"] .bp .btn-dark {
   }
 }
 
-/* ---------- MARQUEE ---------- */
-.bp .marquee {
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  padding: 18px 0;
-  overflow: hidden;
-  white-space: nowrap;
-  margin-top: 30px;
-  -webkit-mask-image: linear-gradient(
-    90deg,
-    transparent,
-    #000 8%,
-    #000 92%,
-    transparent
-  );
-  mask-image: linear-gradient(
-    90deg,
-    transparent,
-    #000 8%,
-    #000 92%,
-    transparent
-  );
-}
-.bp .marquee-track {
-  display: inline-flex;
-  gap: 46px;
-  animation: bp-scrollx 26s linear infinite;
-}
-.bp .marquee:hover .marquee-track {
-  animation-play-state: paused;
-}
-.bp .marquee-track span {
-  font-family: "Archivo";
-  font-weight: 800;
-  font-size: 22px;
-  color: var(--muted);
-  display: inline-flex;
-  align-items: center;
-  gap: 46px;
-  letter-spacing: -0.01em;
-}
-.bp .marquee-track span i::after {
-  content: "●";
-  color: var(--accent-ink);
-  font-size: 9px;
-}
-@keyframes bp-scrollx {
-  to {
-    transform: translateX(-50%);
-  }
-}
-
 /* ---------- SECTIONS ---------- */
 .bp section {
   padding: 88px 0;
@@ -1656,7 +1609,7 @@ html[data-contrast="high"] .bp .btn-dark {
 .bp .about-grid .big {
   font-family: "Archivo";
   font-weight: 700;
-  font-size: clamp(20px, 2.4vw, 28px);
+  font-size: clamp(19px, 2.1vw, 25px);
   line-height: 1.4;
   letter-spacing: -0.01em;
   text-wrap: pretty;
@@ -1729,6 +1682,36 @@ html[data-contrast="high"] .bp .btn-dark {
   text-transform: uppercase;
   letter-spacing: 0.06em;
   margin-top: 8px;
+}
+
+.bp .career {
+  margin-top: 56px;
+}
+.bp .career h3 {
+  font-weight: 800;
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+.bp .career ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.bp .career li {
+  display: grid;
+  grid-template-columns: 1.2fr 1.2fr auto;
+  gap: 4px 24px;
+  padding: 15px 0;
+  border-top: 1px solid var(--line);
+}
+.bp .career li span,
+.bp .career li time {
+  color: var(--muted);
+}
+.bp .career li time {
+  min-width: 100px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
 }
 
 /* projects */
@@ -1867,6 +1850,15 @@ html[data-contrast="high"] .bp .status.live {
   border: 2px solid var(--ok-ink);
 }
 
+/* the games section carries the Bobagi label; the rest of the site is signed
+   Gustavo Perin */
+.bp .bobagi-logo {
+  display: block;
+  width: 190px;
+  height: auto;
+  margin-bottom: 18px;
+}
+
 /* games featured */
 .bp .game-feat {
   background: var(--bg-2);
@@ -1896,7 +1888,7 @@ html[data-contrast="high"] .bp .status.live {
   max-width: 100%;
   aspect-ratio: auto;
 }
-.bp .game-feat + .game-feat,
+.bp .game-grid + .game-feat,
 .bp .game-grid {
   margin-top: 28px;
 }
@@ -2152,8 +2144,7 @@ html[data-contrast="high"] .bp .contact-band {
   }
   .bp .wave,
   .bp .badge-1,
-  .bp .badge-2,
-  .bp .marquee-track {
+  .bp .badge-2 {
     animation: none;
   }
 }
@@ -2167,6 +2158,9 @@ html[data-contrast="high"] .bp .contact-band {
   .bp .hero-side {
     order: -1;
     justify-self: start;
+  }
+  .bp .badge-2 {
+    left: -8px;
   }
   .bp .about-grid,
   .bp .proj-grid,
@@ -2191,6 +2185,16 @@ html[data-contrast="high"] .bp .contact-band {
   }
 }
 @media (max-width: 560px) {
+  .bp .career li {
+    grid-template-columns: 1fr;
+  }
+  .bp .career li time {
+    text-align: left;
+  }
+  .bp .brand {
+    font-size: 17px;
+    gap: 9px;
+  }
   .bp .wrap {
     padding: 0 18px;
   }
@@ -2202,6 +2206,20 @@ html[data-contrast="high"] .bp .contact-band {
   }
   .bp .nav-tools .lang-txt {
     display: none;
+  }
+}
+@media (max-width: 360px) {
+  .bp .brand {
+    font-size: 14px;
+    gap: 7px;
+  }
+  .bp .brand .mark {
+    width: 30px;
+    height: 30px;
+    font-size: 13px;
+  }
+  .bp .nav-tools {
+    gap: 6px;
   }
 }
 </style>

@@ -1,43 +1,27 @@
-# Bobagi.net
+# Gustavo Perin · portfolio
 
-## Overview
-Bobagi.net is a static Vue 3 + Vuetify site that showcases personal experiments and portfolio items. The repository now contains only the client-side code required to render the site; all backend services, authentication, and database layers have been removed to keep the footprint minimal and focused on presentation.
+Source of [bobagi.space](https://bobagi.space), the portfolio of Gustavo Perin, software engineer.
+**Bobagi** is the name he uses for games (and his GitHub handle), not the name of the site.
 
-## Prerequisites
-- [Node.js](https://nodejs.org/) (LTS recommended; see `.nvmrc` for the exact version)
-- [Git](https://git-scm.com/)
+Static Vue 3 single-page app (vue-router + vue-i18n, English and Portuguese). No backend.
 
-## Installation
-Clone the repository and install the frontend dependencies:
+## Running
 
 ```bash
-git clone https://github.com/Bobagi/Bobagi-Website
-cd Bobagi-Website
 npm install
+npm run dev     # https://localhost:8080
+npm run lint
+npm run build   # writes dist/
 ```
 
-## Running the project
-### Local development
-Serve the site locally:
+## Brand images
+
+The favicon and the social card are rendered from `brand/*.html`:
 
 ```bash
-npm run dev
+PUPPETEER_DIR=<dir with puppeteer-core> CHROME=<chrome binary> node brand/render.mjs
 ```
-
-### Production build
-Create a static production bundle in `dist/`:
-
-```bash
-npm run build
-```
-
-The generated files can be hosted by any static file server or CDN; Docker is no longer required because there is no backend or server-rendered content.
-
-## Deploying
-The GitHub Actions workflows build and deploy the static bundle automatically when changes reach `main` or when pull requests into `main` are merged. You can also trigger the workflows manually via the "Run workflow" button in GitHub.
 
 ## License
-This project uses the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## Contact
-If you want to contact me, you can reach me at [gustavoperin067@gmail.com](mailto:gustavoperin067@gmail.com).
+MIT, see [LICENSE](LICENSE).

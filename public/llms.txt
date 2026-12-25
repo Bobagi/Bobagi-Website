@@ -1,9 +1,10 @@
-# Bobagi
+# Gustavo Perin
 
-Bobagi is the personal portfolio of Gustavo Antonio Perin (also known as
-Gustavo Aperin or just "Bobagi"), a Brazilian software developer. It showcases
-web apps, games, automation tools and servers - most of them live on
-subdomains of bobagi.space, with public source code on GitHub.
+Portfolio of Gustavo Perin (full name Gustavo Antonio Perin), a Brazilian
+software engineer. He works on event-driven telecom systems (NestJS,
+TypeScript, Kafka, gRPC, Kubernetes) and builds web apps, tools and games on
+the side. "Bobagi" is the name he releases games under and his GitHub handle;
+it is not a company. Most projects are live on subdomains of bobagi.space.
 
 ## Canonical URL
 - https://bobagi.space/
@@ -14,7 +15,7 @@ subdomains of bobagi.space, with public source code on GitHub.
 ## Live projects (own)
 - Tic Tac Verse (Ultimate Tic Tac Toe game for Android - 9 boards in one, Chaos/Shift modes, 3 CPU levels, 6 languages): https://play.google.com/store/apps/details?id=com.bobagi.tictacverse - source: https://github.com/Bobagi/tictacverse
 - Cartomania (strategic online collectible card game): https://cartomania.bobagi.space - source: https://github.com/Bobagi/cartomania
-- Porkfolio (personal investing platform: Binance crypto automation + B3 stock portfolio): https://porkfolio.bobagi.space
+- Tona (personal investing platform: Binance crypto automation + B3 stock portfolio): https://tona.bobagi.space
 - Warframe Farm Helper (where-to-farm search engine for Warframe: drops, relics, live Void fissures, Nightwave guides - 4 languages): https://warframe.bobagi.space - source: https://github.com/Bobagi/warframe-farm-helper
 - RetroASM (in-browser IDE + simulator for a 16-bit retro Assembly CPU, includes a Bomberman written in Assembly): https://retroasm.bobagi.space - source: https://github.com/Bobagi/Bomberman
 - Rhyme (real-time rhyme & freestyle trainer via Web Speech API, PT/EN/ES): https://rhyme.bobagi.space - source: https://github.com/Bobagi/rhyme
@@ -30,13 +31,13 @@ subdomains of bobagi.space, with public source code on GitHub.
 ## Tools & bots
 - Hero Wars Bot (browser automation that speaks the game's JSON-RPC API directly: own MD5 request signing, local battle simulation with the game's deterministic engine, and a safety layer that blocks any paid spend): https://herowars.bobagi.space
 - Mouse Jiggler (anti-idle utility, downloadable): https://bobagi.space/MouseJiggler
-- Snowflake Proxy (run a Tor Snowflake proxy in the browser): https://bobagi.space/SnowFlake
+- Snowflake Proxy (run a Tor Snowflake proxy in the browser): https://bobagi.space/Snowflake
 - IP Converter: https://next-ip-converter.vercel.app
 - Terraria tModLoader Ubuntu server guide: https://github.com/Bobagi/Terraria-tModLoader-Ubuntu-Server
 - Project Zomboid Ubuntu server guide: https://github.com/Bobagi/Project-Zomboid-Ubuntu-Server
 
 ## Author
-- Gustavo Antonio Perin (a.k.a. Gustavo Aperin, Bobagi)
+- Gustavo Perin (full name Gustavo Antonio Perin; LinkedIn handle gustavoaperin; games released as Bobagi)
 - GitHub: https://github.com/Bobagi
 - LinkedIn: https://www.linkedin.com/in/gustavoaperin/
 - CV (EN): https://bobagi.space/cv/gustavo-antonio-perin-cv-en.pdf

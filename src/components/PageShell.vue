@@ -5,9 +5,10 @@
         <router-link
           to="/"
           class="brand"
+          :aria-label="$t('brand_home')"
         >
-          <span class="mark">B</span>
-          <span>bobagi</span>
+          <span class="mark">GP</span>
+          <span>Gustavo Perin</span>
         </router-link>
         <div class="nav-tools">
           <button
@@ -64,7 +65,7 @@
     <footer>
       <div class="wrap foot-inner">
         <div class="foot-brand">
-          © {{ year }} <span>bobagi</span><span class="foot-rights"> · {{ $t('foot_rights') }}</span>
+          © {{ year }} <span>Gustavo Perin</span><span class="foot-rights"> · {{ $t('foot_rights') }}</span>
         </div>
         <div class="foot-soc">
           <a
@@ -185,7 +186,7 @@ export default {
   margin: 10px 0 14px;
 }
 .bp .pg-head h1 .hl {
-  color: var(--yellow);
+  color: var(--accent-ink);
 }
 .bp .pg-head .lead {
   color: var(--muted);
