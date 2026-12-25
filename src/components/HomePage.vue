@@ -1984,6 +1984,8 @@ html[data-contrast="high"] .bp .status.live {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  min-height: 44px;
+  margin-bottom: -12px;
 }
 .bp .tool .tool-links {
   display: flex;

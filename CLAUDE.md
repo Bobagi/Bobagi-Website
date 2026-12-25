@@ -85,7 +85,7 @@ Vuetify and its plugins are **gone** (2026-07-19), so the old `ERESOLVE` conflic
 grid in `HomePage.vue` is now **data-driven** (`v-for` over the `projects[]` / `gameCards[]`
 arrays in `data()`) - to add a project, append one entry there + two i18n keys (`proj_*` in
 `en.json`/`pt.json`) and drop a 1200×800 screenshot in `public/screenshots/` (generated with
-headless chrome-headless-shell against the live site). Projects: Cartomania, Porkfolio (private
+headless chrome-headless-shell against the live site). Projects: Cartomania (in Games since 2026-12-25), Tona (ex Porkfolio, private
 repo → no GitHub link), Warframe Farm Helper, RetroASM, Rhyme, Chéri Doces + VS.Dragon (client
 work tag, no repo links). Games: **Tic Tac Verse featured first** (Google Play + GitHub buttons;
 the art is the ads-campaign banner and **switches PT/EN with the site locale** -
