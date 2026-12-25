@@ -1,8 +1,8 @@
 # Gustavo Perin
 
 Portfolio of Gustavo Perin (full name Gustavo Antonio Perin), a Brazilian
-software engineer. He works on event-driven telecom systems (NestJS,
-TypeScript, Kafka, gRPC, Kubernetes) and builds web apps, tools and games on
+software engineer. His last job (2024 to 2026) was on event-driven telecom systems
+(NestJS, TypeScript, Kafka, gRPC, Kubernetes), and he builds web apps, tools and games on
 the side. "Bobagi" is the name he releases games under and his GitHub handle;
 it is not a company. Most projects are live on subdomains of bobagi.space.
 

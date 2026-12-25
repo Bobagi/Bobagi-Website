@@ -8,6 +8,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
   "Gustavo Antonio Perin" only in the CV and as `alternateName`.
 - **Bobagi is the games label**: the logo heads the Games section, and it stays as Google Play developer
   name, package ids, GitHub handle and domain. Never put it back as the site name.
+- Left Unifique in Sep 2026 (source: his LinkedIn): copy says "last job" and "looking for a remote or hybrid role".
+  The CV PDFs still say "present" until he supplies new ones.
 - Copy leads with the day job (same facts as `public/cv/*.pdf`, list `career` in `HomePage.vue`); no
   "11+ projects" style trophy numbers. The Hero Wars bot stays last in Games (it breaks a third party's terms).
 - Images: `brand/*.html` rendered by `brand/render.mjs` into `public/icon-gp-*.png` and `public/og-gustavo-perin.png`.

@@ -273,7 +273,7 @@
               >
                 <b>{{ c.place }}</b>
                 <span>{{ $t(c.roleKey) }}</span>
-                <time>{{ c.whenKey ? $t(c.whenKey) : c.when }}</time>
+                <time>{{ c.when }}</time>
               </li>
             </ol>
           </div>
@@ -771,7 +771,7 @@ export default {
       ],
       // same facts as public/cv/*.pdf: change both together
       career: [
-        { place: "Unifique Telecomunicações", roleKey: "career_eng", whenKey: "career_now" },
+        { place: "Unifique Telecomunicações", roleKey: "career_eng", when: "2024 - 2026" },
         { place: "Triplos Tecnologia e Sistemas", roleKey: "career_dev", when: "2021 - 2023" },
         { place: "NetDente", roleKey: "career_jr", when: "2020 - 2021" },
         { place: "Universidade de São Paulo (USP)", roleKey: "career_usp", when: "2018 - 2023" },
