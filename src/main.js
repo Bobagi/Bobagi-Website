@@ -6,8 +6,11 @@ import pt from "./locales/pt.json";
 import router from "./router";
 import "./assets/css/global.css";
 
+// first visit follows the browser language; the saved toggle wins afterwards
+const browserLang = (navigator.languages && navigator.languages[0]) || navigator.language || "en";
+
 const i18n = createI18n({
-  locale: "en",
+  locale: /^pt/i.test(browserLang) ? "pt" : "en",
   fallbackLocale: "en",
   messages: {
     en,

@@ -22,6 +22,7 @@
           v-html="ICONS.external"
         ></span>{{ study.liveLabel }}</a>
         <a
+          v-if="study.github"
           class="btn btn-ghost"
           :href="study.github"
           target="_blank"

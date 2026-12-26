@@ -8,7 +8,6 @@ export const STUDIES = {
     tags: ["Flutter", "Dart", "AdMob", "Play Developer API", "Google Ads"],
     live: "https://play.google.com/store/apps/details?id=com.bobagi.tictacverse",
     liveLabel: "Google Play",
-    github: "https://github.com/Bobagi/tictacverse",
     facts: [
       { n: "6", k: "cs_ttv_f1" },
       { n: "18", k: "cs_ttv_f2" },

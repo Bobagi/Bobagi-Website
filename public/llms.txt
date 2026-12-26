@@ -2,7 +2,8 @@
 
 Portfolio of Gustavo Perin (full name Gustavo Antonio Perin), a Brazilian
 software engineer. His last job (2024 to 2026) was on event-driven telecom systems
-(NestJS, TypeScript, Kafka, gRPC, Kubernetes), and he builds web apps, tools and games on
+(NestJS, TypeScript, Kafka, gRPC, Kubernetes), after almost four years with C# and ASP.NET.
+He is looking for a backend or full-stack role, remote or hybrid, and he builds web apps, tools and games on
 the side. "Bobagi" is the name he releases games under and his GitHub handle;
 it is not a company. Most projects are live on subdomains of bobagi.space.
 
@@ -13,7 +14,7 @@ it is not a company. Most projects are live on subdomains of bobagi.space.
 - English (en) and Brazilian Portuguese (pt) - toggle on the site.
 
 ## Live projects (own)
-- Tic Tac Verse (Ultimate Tic Tac Toe game for Android - 9 boards in one, Chaos/Shift modes, 3 CPU levels, 6 languages): https://play.google.com/store/apps/details?id=com.bobagi.tictacverse - source: https://github.com/Bobagi/tictacverse
+- Tic Tac Verse (Ultimate Tic Tac Toe game for Android - 9 boards in one, Chaos/Shift modes, 3 CPU levels, 6 languages): https://play.google.com/store/apps/details?id=com.bobagi.tictacverse
 - Cartomania (strategic online collectible card game): https://cartomania.bobagi.space - source: https://github.com/Bobagi/cartomania
 - Tona (personal investing platform: Binance crypto automation + B3 stock portfolio): https://tona.bobagi.space
 - Warframe Farm Helper (where-to-farm search engine for Warframe: drops, relics, live Void fissures, Nightwave guides - 4 languages): https://warframe.bobagi.space - source: https://github.com/Bobagi/warframe-farm-helper
@@ -28,8 +29,7 @@ it is not a company. Most projects are live on subdomains of bobagi.space.
 - Chéri Doces (artisan confectionery e-commerce, São Carlos/SP, Brazil): https://cheri.bobagi.space
 - VS.Dragon (hand-printed anime t-shirt storefront, Porto, Portugal): https://vsdragon.bobagi.space
 
-## Tools & bots
-- Hero Wars Bot (browser automation that speaks the game's JSON-RPC API directly: own MD5 request signing, local battle simulation with the game's deterministic engine, and a safety layer that blocks any paid spend): https://herowars.bobagi.space
+## Tools
 - Mouse Jiggler (anti-idle utility, downloadable): https://bobagi.space/MouseJiggler
 - Snowflake Proxy (run a Tor Snowflake proxy in the browser): https://bobagi.space/Snowflake
 - IP Converter: https://next-ip-converter.vercel.app

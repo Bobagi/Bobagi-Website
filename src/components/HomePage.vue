@@ -25,6 +25,10 @@
             @click.prevent="scrollTo('#home')"
           >{{ $t('nav_home') }}</a>
           <a
+            href="#work"
+            @click.prevent="scrollTo('#work')"
+          >{{ $t('nav_work') }}</a>
+          <a
             href="#projects"
             @click.prevent="scrollTo('#projects')"
           >{{ $t('nav_projects') }}</a>
@@ -108,6 +112,10 @@
           href="#home"
           @click.prevent="goMobile('#home')"
         >{{ $t('nav_home') }}</a>
+        <a
+          href="#work"
+          @click.prevent="goMobile('#work')"
+        >{{ $t('nav_work') }}</a>
         <a
           href="#projects"
           @click.prevent="goMobile('#projects')"
@@ -280,6 +288,38 @@
         </div>
       </section>
 
+      <!-- ============ WORK ============ -->
+      <section id="work">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <div>
+              <div class="sec-tag">{{ $t('nav_work') }}</div>
+              <h2>{{ $t('work_title') }}</h2>
+            </div>
+            <p>{{ $t('work_sub') }}</p>
+          </div>
+          <div class="work-grid">
+            <article
+              v-for="w in work"
+              :key="w.id"
+              class="card reveal"
+            >
+              <div class="body">
+                <h3>{{ $t(w.id + '_t') }}</h3>
+                <p>{{ $t(w.id + '_d') }}</p>
+                <div class="tags">
+                  <span
+                    v-for="t in w.tags"
+                    :key="t"
+                    class="tag"
+                  >{{ t }}</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <!-- ============ PROJECTS ============ -->
       <section id="projects">
         <div class="wrap">
@@ -407,15 +447,6 @@
                   ><polygon points="5 3 19 12 5 21 5 3" /></svg>
                   <span>Google Play</span>
                 </a>
-                <a
-                  class="btn btn-ghost"
-                  href="https://github.com/Bobagi/tictacverse"
-                  target="_blank"
-                  rel="noopener"
-                ><span
-                  class="ico"
-                  v-html="ICONS.github"
-                ></span>GitHub</a>
                 <router-link
                   class="btn btn-ghost"
                   to="/p/tictacverse"
@@ -476,50 +507,6 @@
                 </div>
               </div>
             </article>
-          </div>
-
-          <div class="game-feat reveal">
-            <div class="art">
-              <img
-                class="wide"
-                src="/screenshots/herowars.png"
-                alt="Hero Wars Bot"
-                loading="lazy"
-              />
-            </div>
-            <div class="info">
-              <div class="glogo">Hero Wars: Dominion Era</div>
-              <h3><span class="hl">API</span> Bot</h3>
-              <p>{{ $t('game_desc') }}</p>
-              <p>{{ $t('game_how') }}</p>
-              <p class="warn">{{ $t('game_warn') }}</p>
-              <div class="btns">
-                <span
-                  class="status live"
-                  style="align-self:center"
-                >{{ $t('st_live') }}</span>
-                <a
-                  class="btn btn-dark"
-                  href="https://herowars.bobagi.space"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  ><circle
-                    cx="12"
-                    cy="12"
-                    r="9"
-                  /><path d="M3 12h18M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18" /></svg>
-                  <span>{{ $t('cta_site') }}</span>
-                </a>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -692,12 +679,6 @@
                 rel="noopener"
                 class="btn btn-outline-y"
               >{{ $t('cta_cv') }}</a>
-              <a
-                :href="links.coffee"
-                target="_blank"
-                rel="noopener"
-                class="btn btn-outline-y"
-              >☕ {{ $t('cta_coffee') }}</a>
             </div>
             <p class="joke">{{ $t('contact_joke') }}</p>
           </div>
@@ -755,16 +736,18 @@ export default {
         "TypeScript",
         "Node.js",
         "NestJS",
-        "Go",
         "C#",
-        "Python",
+        "ASP.NET",
         "Kafka",
         "gRPC",
         "Kubernetes",
         "Docker",
         "GCP",
         "PostgreSQL",
+        "SQL Server",
         "ClickHouse",
+        "BigQuery",
+        "Go",
         "Vue",
         "Next.js",
         "SvelteKit",
@@ -776,9 +759,13 @@ export default {
         { place: "NetDente", roleKey: "career_jr", when: "2020 - 2021" },
         { place: "Universidade de São Paulo (USP)", roleKey: "career_usp", when: "2018 - 2023" },
       ],
+      // same facts as public/cv/*.pdf: change both together
+      work: [
+        { id: "work1", tags: ["TypeScript", "ClickHouse", "gRPC", "Kafka"] },
+        { id: "work2", tags: ["NestJS", "SFTP", "Kubernetes"] },
+        { id: "work3", tags: ["gRPC", "BigQuery"] },
+      ],
       links: {
-        coffee:
-          "https://www.paypal.com/donate?business=gustavoperin067%40gmail.com&item_name=Support+Gustavo's+Journey&currency_code=USD",
         github: "https://github.com/Bobagi",
         linkedin: "https://www.linkedin.com/in/gustavoaperin/",
         mail: "mailto:gustavoperin067@gmail.com",
@@ -879,7 +866,7 @@ export default {
     },
     cvHref() {
       // ?v= busts the Cloudflare edge cache; bump it whenever the PDFs change
-      const v = "20260811";
+      const v = "20261226";
       return this.locale === "pt"
         ? `/cv/gustavo-antonio-perin-cv-pt.pdf?v=${v}`
         : `/cv/gustavo-antonio-perin-cv-en.pdf?v=${v}`;
@@ -1712,6 +1699,18 @@ html[data-contrast="high"] .bp .btn-dark {
   min-width: 100px;
   text-align: right;
   font-variant-numeric: tabular-nums;
+}
+
+/* work */
+.bp .work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+@media (max-width: 960px) {
+  .bp .work-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* projects */
